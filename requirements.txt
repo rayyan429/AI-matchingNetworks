@@ -1,0 +1,7 @@
+mcp>=2.4
+spicelib>=1.6
+scikit-rf>=2.3
+numpy>=2.1
+scipy>=1.18
+matplotlib>=3.9
+pypdf>=7.4

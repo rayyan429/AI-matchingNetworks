@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+# private or third-party files: antenna data, manufacturers' datasheets, earlier jobs
+inbox/*
+!inbox/README.md
+knowledge/datasheets/*
+!knowledge/datasheets/README.md
+knowledge/parts/*
+!knowledge/parts/README.md
+projects/
+# the current job: can hold third-party antenna data and datasheet numbers
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+knowledge/part_data.json
+.env
+scripts/scratch/*
+!scripts/scratch/.gitkeep
+.claude/settings.local.json

@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "rf-knowledge": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "mcp/start.py",
+        "rf_knowledge_server.py"
+      ]
+    },
+    "ltspice": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "mcp/start.py",
+        "ltspice_server.py"
+      ]
+    }
+  }
+}
