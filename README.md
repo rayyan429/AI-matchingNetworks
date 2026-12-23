@@ -20,7 +20,7 @@ The fix is a **matching network**: two or three tiny capacitors and inductors be
 - **Every part is slightly wrong.** With ±5% parts, a design that works on paper can fail on the production line.
 - **It's never finished.** Change the board, the casing or the supplier, and you do it again.
 
-So engineers end up in a loop: pick values, simulate, adjust, check the tolerance, repeat. Each step is simple. The volume is the problem.
+So engineers end up in a loop: pick values, simulate, adjust, check the tolerance, repeat. Each step is simple but the process itself exhausts a lot of time.
 
 ## Why I built this
 
